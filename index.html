@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>C2 Research Roadmap — Hayat × Zewditu</title>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#1a2733;--muted:#5b6b7a;--line:#e3e9ef;--done:#1a9e6b;--active:#2470d8;--todo:#9aa8b5;--blocked:#d84545;--risk:#c05621;--accent:#0f4c81}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:60px}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+header{background:linear-gradient(135deg,#0f4c81,#2470d8);color:#fff;padding:28px 0;border-radius:0 0 18px 18px}
+h1{font-size:1.35rem;margin-bottom:4px}
+.subtitle{opacity:.92;font-size:.88rem}
+.links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.links a{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;padding:6px 12px;border-radius:20px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px}
+.progress-outer{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:8px}
+.progress-inner{height:100%;background:var(--done);width:0;transition:width .6s}
+.now{border-left:5px solid var(--active);background:#eaf2fd}
+.now h2{font-size:1rem;color:var(--accent);margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.8rem;color:var(--muted);margin-top:10px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:12px;overflow:hidden}
+summary{cursor:pointer;padding:13px 16px;list-style:none;display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+summary::-webkit-details-marker{display:none}
+summary .st{margin-left:auto;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:12px;white-space:nowrap}
+.p-body{padding:14px 16px;border-top:1px solid var(--line);font-weight:400}
+.meta{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0;font-size:.85rem}
+.meta span b{color:var(--muted);font-weight:600}
+.p-body ul{margin:8px 0 8px 18px;font-size:.88rem}
+.p-body li{margin-bottom:4px}
+.tag{display:inline-block;background:#eef3f8;border-radius:6px;padding:2px 8px;font-size:.73rem;color:var(--accent);margin:2px 4px 2px 0}
+.out{font-size:.85rem;background:#e2f6ec;border-radius:8px;padding:8px 10px;margin-top:8px}
+.acad{font-size:.83rem;color:var(--muted);margin-top:8px}
+.st-done{background:#e2f6ec;color:var(--done)}.st-active{background:#e3edfb;color:var(--active)}.st-todo{background:#eef1f4;color:var(--muted)}.st-blocked{background:#fbe4e4;color:var(--blocked)}
+.pnum{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:#fff;flex-shrink:0}
+.pn-done{background:var(--done)}.pn-active{background:var(--active)}.pn-todo{background:var(--todo)}.pn-blocked{background:var(--blocked)}
+.timeline{display:flex;gap:3px;margin-top:6px}
+.timeline div{flex:1;text-align:center;font-size:.64rem;color:var(--muted);border-top:5px solid var(--line);padding-top:5px}
+.timeline .hot{border-color:var(--risk);color:var(--risk);font-weight:700}
+.risk{border-left:5px solid var(--risk);background:#fdf3ea}
+.risk b{color:var(--risk)}
+h2.sec{font-size:1.02rem;margin-top:26px;color:var(--accent)}
+.updated{font-size:.75rem;color:var(--muted);text-align:center;margin-top:26px}
+a{color:var(--active)}
+@media(min-width:640px){.meta{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1 id="t"></h1>
+<div class="subtitle" id="st"></div>
+<div class="links" id="links"></div>
+</div></header>
+<div class="wrap">
+  <div class="card">
+    <b>Overall progress</b><span id="pct" style="float:right;font-size:.85rem;color:var(--muted)"></span>
+    <div class="progress-outer"><div class="progress-inner" id="bar"></div></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="card now"><h2>📌 What we should be doing NOW</h2><div id="now" style="font-size:.9rem"></div></div>
+  <h2 class="sec">🗓️ The year at a glance</h2>
+  <div class="card"><div class="timeline" id="tl"></div>
+    <div style="font-size:.78rem;color:var(--muted);margin-top:8px">Red = crunch / exam-lockdown zones. Expand any phase below for full details.</div>
+  </div>
+  <h2 class="sec">📋 Phases</h2>
+  <div id="phases"></div>
+  <h2 class="sec">👥 Team & current tasks</h2>
+  <div class="card"><div id="members"></div>
+    <div style="font-size:.78rem;color:var(--muted);margin-top:10px">Statuses update after the bot verifies submitted work. Assignments consider skill, availability, load carried, and stated comfort — see team/skill-profile-questions.md.</div>
+  </div>
+  <h2 class="sec">⚠️ Risk zones</h2>
+  <div id="risks"></div>
+  <h2 class="sec">🆘 Need help?</h2>
+  <div class="card" id="help" style="font-size:.88rem"></div>
+  <div class="updated" id="upd"></div>
+</div>
+<script src="data.js"></script>
+<script>
+const D = window.SITE_DATA;
+const SNAME = {done:"Done", active:"In progress", todo:"Not started", blocked:"Blocked"};
+const SCOL  = {done:"var(--done)", active:"var(--active)", todo:"var(--todo)", blocked:"var(--blocked)"};
+document.getElementById('t').textContent = D.title;
+document.getElementById('st').textContent = D.subtitle;
+document.getElementById('links').innerHTML = D.links.map(l=>`<a href="${l.url}" target="_blank">${l.label}</a>`).join('');
+document.getElementById('now').innerHTML = D.now;
+const done = D.phases.filter(p=>p.status==='done').length;
+const pct = Math.round(done/D.phases.length*100);
+document.getElementById('bar').style.width = pct+'%';
+document.getElementById('pct').textContent = `${done}/${D.phases.length} phases · ${pct}%`;
+document.getElementById('legend').innerHTML = Object.keys(SNAME).map(k=>`<span><span class="dot" style="background:${SCOL[k]}"></span>${SNAME[k]}</span>`).join('');
+document.getElementById('tl').innerHTML = D.months.map(m=>`<div class="${m.hot?'hot':''}">${m.m}${m.note?'<br>'+m.note:''}</div>`).join('');
+document.getElementById('phases').innerHTML = D.phases.map(p=>`
+<details ${p.status==='active'?'open':''}>
+  <summary>
+    <span class="pnum pn-${p.status}">${p.n}</span>${p.name}
+    <span class="st st-${p.status}">${SNAME[p.status]}</span>
+  </summary>
+  <div class="p-body">
+    <div class="meta">
+      <span><b>Window:</b> ${p.window}</span>
+      <span><b>Official:</b> ${p.official}</span>
+      <span><b>Internal target:</b> ${p.internal}</span>
+    </div>
+    <b style="font-size:.85rem">Tasks</b>
+    <ul>${p.tasks.map(t=>`<li>${t}</li>`).join('')}</ul>
+    <div class="acad">📚 ${p.academic}</div>
+    <div class="out">✅ <b>Output:</b> ${p.output}</div>
+    <div style="margin-top:8px">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+  </div>
+</details>`).join('');
+document.getElementById('members').innerHTML = D.members.map(m=>`
+<div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)">
+  <span class="dot" style="background:${SCOL[m.status]};width:11px;height:11px"></span>
+  <div style="flex:1"><b style="font-size:.9rem">${m.firstName}</b> <span style="color:var(--muted);font-size:.78rem">${m.handle}</span>
+    <div style="font-size:.8rem;color:var(--muted)">${m.current} · Seat ${m.seat}</div></div>
+  <span class="st st-${m.status}">${SNAME[m.status]}</span>
+</div>`).join('');
+document.getElementById('risks').innerHTML = D.risks.map(r=>`<div class="card risk"><b>${r.title}</b><div style="font-size:.88rem;margin-top:4px">${r.text}</div></div>`).join('');
+document.getElementById('help').innerHTML = '<ul style="margin-left:18px">'+D.help.map(h=>`<li style="margin-bottom:6px">${h}</li>`).join('')+'</ul>';
+document.getElementById('upd').textContent = 'Last updated: '+D.lastUpdated+' · Statuses update after manager approval · Built and maintained with the group’s AI research workflow';
+</script>
+</body>
+</html>
