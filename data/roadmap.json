@@ -1,0 +1,441 @@
+{
+  "data": {
+    "title": "C2 Final-Year Research Roadmap",
+    "institution": "Hayat Medical College \u00d7 Zewditu Memorial Hospital",
+    "subtitle": "6-member group clinical research coordination for the GP qualification year",
+    "lastUpdated": "2026-12-25",
+    "links": [
+      {
+        "label": "Telegram group",
+        "url": "https://t.me/+WIQZVauV-29jMzk8"
+      },
+      {
+        "label": "Research bot",
+        "url": "https://t.me/Barni92_bot"
+      },
+      {
+        "label": "Project repository",
+        "url": "https://github.com/BarniGPT-dev/Research_MedSchool"
+      }
+    ],
+    "now": {
+      "eyebrow": "Active priority",
+      "heading": "Phase 0 \u2014 Topic selection",
+      "paragraphs": [
+        {
+          "text": "Each member brings 2 topic ideas (problem \u2192 question \u2192 where the data lives). Then: one 90-minute sitting \u2192 kill criteria \u2192 weighted scoring \u2192 verify the top 3 at the hospital \u2192 submit 3 ranked titles."
+        },
+        {
+          "text": "Do not wait for the bot or any tool \u2014 the sitting happens this week regardless.",
+          "emphasis": true
+        }
+      ]
+    },
+    "members": [
+      {
+        "firstName": "Bernabas",
+        "handle": "@Barni92",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      },
+      {
+        "firstName": "Amanuel",
+        "handle": "@AmeeLemu",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      },
+      {
+        "firstName": "Betaniya",
+        "handle": "@betaniya",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      },
+      {
+        "firstName": "Samual",
+        "handle": "@Samio6",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      },
+      {
+        "firstName": "Ruth",
+        "handle": "@Rmnjwab",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      },
+      {
+        "firstName": "Eden",
+        "handle": "@sunny_candle",
+        "seat": "\u2014",
+        "current": "Bring 2 topics + claim a seat",
+        "status": "todo"
+      }
+    ],
+    "months": [
+      {
+        "m": "Dec",
+        "hot": false,
+        "targetPhase": 0
+      },
+      {
+        "m": "Jan",
+        "hot": false,
+        "targetPhase": 1
+      },
+      {
+        "m": "Feb",
+        "hot": true,
+        "note": "Proposal crunch",
+        "targetPhase": 2
+      },
+      {
+        "m": "Mar",
+        "hot": true,
+        "note": "Proposal crunch",
+        "targetPhase": 2
+      },
+      {
+        "m": "Apr",
+        "hot": true,
+        "note": "Collection",
+        "targetPhase": 4
+      },
+      {
+        "m": "May",
+        "hot": true,
+        "note": "Report crunch",
+        "targetPhase": 5
+      },
+      {
+        "m": "Jun",
+        "hot": true,
+        "note": "Qual lockdown",
+        "targetPhase": 6
+      },
+      {
+        "m": "Jul",
+        "hot": true,
+        "note": "Qual exam",
+        "targetPhase": 6
+      },
+      {
+        "m": "Aug",
+        "hot": false,
+        "note": "Defense",
+        "targetPhase": 6
+      }
+    ],
+    "phases": [
+      {
+        "n": 0,
+        "name": "Topic selection",
+        "status": "active",
+        "window": "Dec 25, 2026 \u2013 Jan 10, 2027",
+        "official": "Proposed titles due Dec 25, 2026",
+        "internal": "Top 3 verified titles submitted ASAP",
+        "tasks": [
+          {
+            "text": "Each member brings 2 screened topic ideas (12 total) + 12 suggested topics = pool of 24",
+            "done": false
+          },
+          {
+            "text": "Group sitting: kill criteria \u2192 weighted scoring (max 60) \u2192 top 5 get verification owners",
+            "done": false
+          },
+          {
+            "text": "Verify top 3 at Zewditu within 2 days: open 5 charts, get real case volume, quick literature scan",
+            "done": false
+          },
+          {
+            "text": "Submit 3 ranked titles in plain format",
+            "done": false
+          }
+        ],
+        "academic": "Module 0 \u2014 Research questions & study designs",
+        "output": "1 chosen topic + 2 ranked backups",
+        "tags": [
+          "sitting",
+          "scoring",
+          "verification"
+        ]
+      },
+      {
+        "n": 1,
+        "name": "Orientation + literature foundation",
+        "status": "todo",
+        "window": "January 2027",
+        "official": "Orientation Jan 25, 2027 (date to confirm with RCO)",
+        "internal": "Literature matrix started by Jan 31",
+        "tasks": [
+          {
+            "text": "Get the department's official proposal format/guideline",
+            "done": false
+          },
+          {
+            "text": "Ask RCO 4 things: proposal format \u00b7 Python-vs-SPSS acceptance \u00b7 earliest data-collection window \u00b7 are medical-education topics acceptable",
+            "done": false
+          },
+          {
+            "text": "Set up Zotero group library; literature search; matrix of 30\u201340 papers",
+            "done": false
+          },
+          {
+            "text": "Draft the background section; refine objectives",
+            "done": false
+          }
+        ],
+        "academic": "Module 1 \u2014 Finding & reading papers; the literature matrix; referencing",
+        "output": "Literature matrix + draft background",
+        "tags": [
+          "orientation",
+          "Zotero",
+          "literature"
+        ]
+      },
+      {
+        "n": 2,
+        "name": "Proposal build",
+        "status": "todo",
+        "window": "Feb 1 \u2013 Mar 31, 2027",
+        "official": "Proposal draft 1 due Mar 31, 2027",
+        "internal": "Complete internal draft by Mar 17 (14-day buffer)",
+        "tasks": [
+          {
+            "text": "Write full proposal: background, objectives, methods, variables, sample size, work plan, budget",
+            "done": false
+          },
+          {
+            "text": "Advisor feedback cycle (protect the buffer \u2014 submit early)",
+            "done": false
+          },
+          {
+            "text": "Parallel: draft KoboToolbox form, data dictionary, analysis notebook on dummy data",
+            "done": false
+          },
+          {
+            "text": "Parallel: pre-write report introduction + methods chapters",
+            "done": false
+          }
+        ],
+        "academic": "Module 2 \u2014 Anatomy of a proposal; variables & operational definitions; sample size",
+        "output": "Submitted draft proposal + working data tools",
+        "tags": [
+          "proposal",
+          "crunch zone 1"
+        ]
+      },
+      {
+        "n": 3,
+        "name": "Approval + pre-field readiness",
+        "status": "todo",
+        "window": "Apr 1 \u2013 Apr 13, 2027",
+        "official": "Draft 2 (approval) Apr 10 \u00b7 Final proposal to Department Apr 13",
+        "internal": "Ethics submitted as early as allowed; tools frozen by Apr 13",
+        "tasks": [
+          {
+            "text": "Final proposal revisions; ethics/IRB submission (earlier if the department allows)",
+            "done": false
+          },
+          {
+            "text": "Pilot the Kobo form on 5\u201310 records/volunteers",
+            "done": false
+          },
+          {
+            "text": "Freeze the analysis notebook (tested on dummy data); format empty results tables/figures",
+            "done": false
+          },
+          {
+            "text": "Final collection plan: who, where, which days",
+            "done": false
+          }
+        ],
+        "academic": "Module 3 \u2014 Ethics, consent, and pilot testing",
+        "output": "Approved proposal + ethics in motion + tested collection tool",
+        "tags": [
+          "ethics",
+          "pilot"
+        ]
+      },
+      {
+        "n": 4,
+        "name": "Data collection",
+        "status": "todo",
+        "window": "Apr 14 \u2013 Apr 30, 2027 (HARD STOP Apr 30)",
+        "official": "Dates to be communicated by department \u2014 our plan: \u2264 2.5 weeks",
+        "internal": "Clean, locked dataset by Apr 30 (protects qual study)",
+        "tasks": [
+          {
+            "text": "Collect per protocol (record review or survey)",
+            "done": false
+          },
+          {
+            "text": "Daily quality checks; weekly group sync",
+            "done": false
+          },
+          {
+            "text": "De-identified export to department-approved secure storage only",
+            "done": false
+          },
+          {
+            "text": "No patient identifiers in GitHub, Colab, or Telegram \u2014 ever",
+            "done": false
+          }
+        ],
+        "academic": "Module 4 \u2014 Data management and quality control",
+        "output": "Clean, locked dataset",
+        "tags": [
+          "collection",
+          "crunch zone 2"
+        ]
+      },
+      {
+        "n": 5,
+        "name": "Analysis + report",
+        "status": "todo",
+        "window": "May 1 \u2013 Jun 4, 2027",
+        "official": "Report draft 1: May 22 \u00b7 Draft 2: May 28 \u00b7 Draft 3 (approval): Jun 2 \u00b7 Approved report: Jun 4",
+        "internal": "Report essentially complete by May 20; Jun 1\u20134 light rotated revisions only",
+        "tasks": [
+          {
+            "text": "Run the pre-built analysis pipeline on the real dataset",
+            "done": false
+          },
+          {
+            "text": "Fill the pre-formatted results tables/figures",
+            "done": false
+          },
+          {
+            "text": "Write results + discussion; assemble pre-written intro/methods",
+            "done": false
+          },
+          {
+            "text": "Advisor ping-pong on drafts \u2014 rotated so qual study is protected",
+            "done": false
+          }
+        ],
+        "academic": "Module 5 \u2014 The statistics you actually need",
+        "output": "Approved research report by Jun 4 \u2014 last obligation before qual month",
+        "tags": [
+          "analysis",
+          "report",
+          "crunch zone 2"
+        ]
+      },
+      {
+        "n": 6,
+        "name": "Defense + final submission",
+        "status": "todo",
+        "window": "Jun 5 \u2013 Aug 20, 2027",
+        "official": "Defense Aug 13, 2027 \u00b7 Final report after feedback Aug 20, 2027",
+        "internal": "Defense prep starts after the last qual exam paper",
+        "tasks": [
+          {
+            "text": "Slides from template; anticipated-questions bank",
+            "done": false
+          },
+          {
+            "text": "Two mock defenses with the group",
+            "done": false
+          },
+          {
+            "text": "Incorporate committee feedback; submit final report",
+            "done": false
+          }
+        ],
+        "academic": "Module 6 \u2014 Presenting and defending",
+        "output": "Defended, final approved report",
+        "tags": [
+          "defense"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "title": "Crunch zone 1 \u2014 Feb\u2013Mar 2027",
+        "text": "The proposal is written while rotations continue. Mitigation: literature review starts in January with a matrix from day 1, so the proposal background is mostly assembled, not invented.",
+        "severity": "elevated"
+      },
+      {
+        "title": "Crunch zone 2 \u2014 Apr 13 to Jun 4, 2027",
+        "text": "Ethics, collection, analysis, and a full report in ~7 weeks \u2014 colliding with the start of qual study. Engineering controls: collection hard-stops Apr 30; report done by May 20; everything data-independent finished before April (pipeline pre-built, chapters pre-written, results shells waiting).",
+        "severity": "critical"
+      },
+      {
+        "title": "Qual lockdown \u2014 Jun\u2013Jul 2027",
+        "text": "Qualification exam season: zero research obligations except genuine emergencies. The report was approved Jun 4. Defense prep starts after the last exam paper; defense is Aug 13.",
+        "severity": "elevated"
+      }
+    ],
+    "help": [
+      {
+        "lead": "Confused about a step?",
+        "body": "Read the matching academy module in the repo (Module 0 for topic selection \u2014 25 min read), or ask the research bot in Telegram."
+      },
+      {
+        "lead": "Finished a task?",
+        "body": "Send it to the bot for review before it counts as done. Your status on this page updates automatically once verified."
+      },
+      {
+        "lead": "Found new info from school?",
+        "body": "Tell the bot or push an update from a remote terminal \u2014 deadlines and rules live dynamically in the server store."
+      },
+      {
+        "lead": "Deep methodology questions?",
+        "body": "The Kiro workspace chat remains the senior review layer for big decisions."
+      }
+    ],
+    "deadlines": [
+      {
+        "label": "Orientation",
+        "date": "2027-01-25",
+        "phase": 1
+      },
+      {
+        "label": "Proposal draft 1",
+        "date": "2027-03-31",
+        "phase": 2
+      },
+      {
+        "label": "Final proposal",
+        "date": "2027-04-13",
+        "phase": 3
+      },
+      {
+        "label": "Collection hard stop",
+        "date": "2027-04-30",
+        "phase": 4
+      },
+      {
+        "label": "Report draft 1",
+        "date": "2027-05-22",
+        "phase": 5
+      },
+      {
+        "label": "Approved report",
+        "date": "2027-06-04",
+        "phase": 5
+      },
+      {
+        "label": "Defense",
+        "date": "2027-08-13",
+        "phase": 6
+      },
+      {
+        "label": "Final report",
+        "date": "2027-08-20",
+        "phase": 6
+      }
+    ]
+  },
+  "meta": {
+    "version": 3,
+    "lastUpdated": "2026-12-25",
+    "updatedBy": "remote-terminal",
+    "sourceUrl": null,
+    "lastSyncAt": null
+  }
+}
