@@ -3,12 +3,8 @@
     "title": "C2 Final-Year Research Roadmap",
     "institution": "Hayat Medical College \u00d7 Zewditu Memorial Hospital",
     "subtitle": "6-member group clinical research coordination for the GP qualification year",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-28",
     "links": [
-      {
-        "label": "Telegram group",
-        "url": "https://t.me/+WIQZVauV-29jMzk8"
-      },
       {
         "label": "Research bot",
         "url": "https://t.me/Barni92_bot"
@@ -36,42 +32,42 @@
         "firstName": "Bernabas",
         "handle": "@Barni92",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
-        "status": "todo"
+        "current": "Topics accepted \u2705 \u2014 join the group sitting",
+        "status": "done"
       },
       {
         "firstName": "Amanuel",
         "handle": "@AmeeLemu",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
+        "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Betaniya",
         "handle": "@betaniya",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
+        "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Samual",
         "handle": "@Samio6",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
+        "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Ruth",
         "handle": "@Rmnjwab",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
+        "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Eden",
         "handle": "@sunny_candle",
         "seat": "\u2014",
-        "current": "Bring 2 topics + claim a seat",
+        "current": "Bring 2 topics for bot review",
         "status": "todo"
       }
     ],
@@ -433,7 +429,7 @@
   },
   "meta": {
     "version": 3,
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-28",
     "updatedBy": "remote-terminal",
     "sourceUrl": null,
     "lastSyncAt": null
