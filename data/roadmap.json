@@ -46,8 +46,8 @@
         "firstName": "Betaniya",
         "handle": "@betaniya",
         "seat": "\u2014",
-        "current": "Bring 2 topics for bot review",
-        "status": "todo"
+        "current": "Topics accepted \u2705 \u2014 join the group sitting",
+        "status": "done"
       },
       {
         "firstName": "Samual",
@@ -430,7 +430,7 @@
   "meta": {
     "version": 3,
     "lastUpdated": "2026-12-28",
-    "updatedBy": "remote-terminal",
+    "updatedBy": "research-bot",
     "sourceUrl": null,
     "lastSyncAt": null
   }
