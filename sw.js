@@ -20,15 +20,18 @@ self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   const url = new URL(e.request.url);
   // Live data: network first, cache fallback (offline view of last snapshot).
+  // audit [16]: the app appends ?ts=... to bypass HTTP cache — key the cache by
+  // the canonical URL (no query), or offline fallback never matches.
   if (url.pathname.endsWith("data/roadmap.json")) {
+    const key = url.origin + url.pathname;
     e.respondWith(
       fetch(e.request)
         .then((r) => {
           const copy = r.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
+          caches.open(CACHE).then((c) => c.put(key, copy));
           return r;
         })
-        .catch(() => caches.match(e.request))
+        .catch(() => caches.match(key))
     );
     return;
   }
