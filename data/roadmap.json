@@ -1,7 +1,7 @@
 {
   "data": {
     "title": "C2 Final-Year Research Roadmap",
-    "institution": "Hayat Medical College \u00d7 Zewditu Memorial Hospital",
+    "institution": "Hayat Medical College × Zewditu Memorial Hospital",
     "subtitle": "6-member group clinical research coordination for the GP qualification year",
     "lastUpdated": "2026-12-28",
     "links": [
@@ -16,13 +16,13 @@
     ],
     "now": {
       "eyebrow": "Active priority",
-      "heading": "Phase 0 \u2014 Topic selection",
+      "heading": "Phase 0 — Topic selection",
       "paragraphs": [
         {
-          "text": "Each member brings 2 topic ideas (problem \u2192 question \u2192 where the data lives). Then: one 90-minute sitting \u2192 kill criteria \u2192 weighted scoring \u2192 verify the top 3 at the hospital \u2192 submit 3 ranked titles."
+          "text": "Each member brings 2 topic ideas (problem → question → where the data lives). Then: one 90-minute sitting → kill criteria → weighted scoring → verify the top 3 at the hospital → submit 3 ranked titles."
         },
         {
-          "text": "Do not wait for the bot or any tool \u2014 the sitting happens this week regardless.",
+          "text": "Do not wait for the bot or any tool — the sitting happens this week regardless.",
           "emphasis": true
         }
       ]
@@ -31,42 +31,42 @@
       {
         "firstName": "Bernabas",
         "handle": "@Barni92",
-        "seat": "\u2014",
-        "current": "Topics accepted \u2705 \u2014 join the group sitting",
+        "seat": "—",
+        "current": "Topics accepted ✅ — join the group sitting",
         "status": "done"
       },
       {
         "firstName": "Amanuel",
         "handle": "@AmeeLemu",
-        "seat": "\u2014",
+        "seat": "—",
         "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Betaniya",
         "handle": "@betaniya",
-        "seat": "\u2014",
-        "current": "Topics accepted \u2705 \u2014 join the group sitting",
+        "seat": "—",
+        "current": "Topics accepted ✅ — join the group sitting",
         "status": "done"
       },
       {
         "firstName": "Samual",
         "handle": "@Samio6",
-        "seat": "\u2014",
+        "seat": "—",
         "current": "Bring 2 topics for bot review",
         "status": "todo"
       },
       {
         "firstName": "Ruth",
         "handle": "@Rmnjwab",
-        "seat": "\u2014",
-        "current": "Bring 2 topics for bot review",
-        "status": "todo"
+        "seat": "—",
+        "current": "Topics accepted ✅ — join the group sitting",
+        "status": "done"
       },
       {
         "firstName": "Eden",
         "handle": "@sunny_candle",
-        "seat": "\u2014",
+        "seat": "—",
         "current": "Bring 2 topics for bot review",
         "status": "todo"
       }
@@ -130,7 +130,7 @@
         "n": 0,
         "name": "Topic selection",
         "status": "active",
-        "window": "Dec 25, 2026 \u2013 Jan 10, 2027",
+        "window": "Dec 25, 2026 – Jan 10, 2027",
         "official": "Proposed titles due Dec 25, 2026",
         "internal": "Top 3 verified titles submitted ASAP",
         "tasks": [
@@ -139,7 +139,7 @@
             "done": false
           },
           {
-            "text": "Group sitting: kill criteria \u2192 weighted scoring (max 60) \u2192 top 5 get verification owners",
+            "text": "Group sitting: kill criteria → weighted scoring (max 60) → top 5 get verification owners",
             "done": false
           },
           {
@@ -151,7 +151,7 @@
             "done": false
           }
         ],
-        "academic": "Module 0 \u2014 Research questions & study designs",
+        "academic": "Module 0 — Research questions & study designs",
         "output": "1 chosen topic + 2 ranked backups",
         "tags": [
           "sitting",
@@ -172,11 +172,11 @@
             "done": false
           },
           {
-            "text": "Ask RCO 4 things: proposal format \u00b7 Python-vs-SPSS acceptance \u00b7 earliest data-collection window \u00b7 are medical-education topics acceptable",
+            "text": "Ask RCO 4 things: proposal format · Python-vs-SPSS acceptance · earliest data-collection window · are medical-education topics acceptable",
             "done": false
           },
           {
-            "text": "Set up Zotero group library; literature search; matrix of 30\u201340 papers",
+            "text": "Set up Zotero group library; literature search; matrix of 30–40 papers",
             "done": false
           },
           {
@@ -184,7 +184,7 @@
             "done": false
           }
         ],
-        "academic": "Module 1 \u2014 Finding & reading papers; the literature matrix; referencing",
+        "academic": "Module 1 — Finding & reading papers; the literature matrix; referencing",
         "output": "Literature matrix + draft background",
         "tags": [
           "orientation",
@@ -196,7 +196,7 @@
         "n": 2,
         "name": "Proposal build",
         "status": "todo",
-        "window": "Feb 1 \u2013 Mar 31, 2027",
+        "window": "Feb 1 – Mar 31, 2027",
         "official": "Proposal draft 1 due Mar 31, 2027",
         "internal": "Complete internal draft by Mar 17 (14-day buffer)",
         "tasks": [
@@ -205,7 +205,7 @@
             "done": false
           },
           {
-            "text": "Advisor feedback cycle (protect the buffer \u2014 submit early)",
+            "text": "Advisor feedback cycle (protect the buffer — submit early)",
             "done": false
           },
           {
@@ -217,7 +217,7 @@
             "done": false
           }
         ],
-        "academic": "Module 2 \u2014 Anatomy of a proposal; variables & operational definitions; sample size",
+        "academic": "Module 2 — Anatomy of a proposal; variables & operational definitions; sample size",
         "output": "Submitted draft proposal + working data tools",
         "tags": [
           "proposal",
@@ -228,8 +228,8 @@
         "n": 3,
         "name": "Approval + pre-field readiness",
         "status": "todo",
-        "window": "Apr 1 \u2013 Apr 13, 2027",
-        "official": "Draft 2 (approval) Apr 10 \u00b7 Final proposal to Department Apr 13",
+        "window": "Apr 1 – Apr 13, 2027",
+        "official": "Draft 2 (approval) Apr 10 · Final proposal to Department Apr 13",
         "internal": "Ethics submitted as early as allowed; tools frozen by Apr 13",
         "tasks": [
           {
@@ -237,7 +237,7 @@
             "done": false
           },
           {
-            "text": "Pilot the Kobo form on 5\u201310 records/volunteers",
+            "text": "Pilot the Kobo form on 5–10 records/volunteers",
             "done": false
           },
           {
@@ -249,7 +249,7 @@
             "done": false
           }
         ],
-        "academic": "Module 3 \u2014 Ethics, consent, and pilot testing",
+        "academic": "Module 3 — Ethics, consent, and pilot testing",
         "output": "Approved proposal + ethics in motion + tested collection tool",
         "tags": [
           "ethics",
@@ -260,8 +260,8 @@
         "n": 4,
         "name": "Data collection",
         "status": "todo",
-        "window": "Apr 14 \u2013 Apr 30, 2027 (HARD STOP Apr 30)",
-        "official": "Dates to be communicated by department \u2014 our plan: \u2264 2.5 weeks",
+        "window": "Apr 14 – Apr 30, 2027 (HARD STOP Apr 30)",
+        "official": "Dates to be communicated by department — our plan: ≤ 2.5 weeks",
         "internal": "Clean, locked dataset by Apr 30 (protects qual study)",
         "tasks": [
           {
@@ -277,11 +277,11 @@
             "done": false
           },
           {
-            "text": "No patient identifiers in GitHub, Colab, or Telegram \u2014 ever",
+            "text": "No patient identifiers in GitHub, Colab, or Telegram — ever",
             "done": false
           }
         ],
-        "academic": "Module 4 \u2014 Data management and quality control",
+        "academic": "Module 4 — Data management and quality control",
         "output": "Clean, locked dataset",
         "tags": [
           "collection",
@@ -292,9 +292,9 @@
         "n": 5,
         "name": "Analysis + report",
         "status": "todo",
-        "window": "May 1 \u2013 Jun 4, 2027",
-        "official": "Report draft 1: May 22 \u00b7 Draft 2: May 28 \u00b7 Draft 3 (approval): Jun 2 \u00b7 Approved report: Jun 4",
-        "internal": "Report essentially complete by May 20; Jun 1\u20134 light rotated revisions only",
+        "window": "May 1 – Jun 4, 2027",
+        "official": "Report draft 1: May 22 · Draft 2: May 28 · Draft 3 (approval): Jun 2 · Approved report: Jun 4",
+        "internal": "Report essentially complete by May 20; Jun 1–4 light rotated revisions only",
         "tasks": [
           {
             "text": "Run the pre-built analysis pipeline on the real dataset",
@@ -309,12 +309,12 @@
             "done": false
           },
           {
-            "text": "Advisor ping-pong on drafts \u2014 rotated so qual study is protected",
+            "text": "Advisor ping-pong on drafts — rotated so qual study is protected",
             "done": false
           }
         ],
-        "academic": "Module 5 \u2014 The statistics you actually need",
-        "output": "Approved research report by Jun 4 \u2014 last obligation before qual month",
+        "academic": "Module 5 — The statistics you actually need",
+        "output": "Approved research report by Jun 4 — last obligation before qual month",
         "tags": [
           "analysis",
           "report",
@@ -325,8 +325,8 @@
         "n": 6,
         "name": "Defense + final submission",
         "status": "todo",
-        "window": "Jun 5 \u2013 Aug 20, 2027",
-        "official": "Defense Aug 13, 2027 \u00b7 Final report after feedback Aug 20, 2027",
+        "window": "Jun 5 – Aug 20, 2027",
+        "official": "Defense Aug 13, 2027 · Final report after feedback Aug 20, 2027",
         "internal": "Defense prep starts after the last qual exam paper",
         "tasks": [
           {
@@ -342,7 +342,7 @@
             "done": false
           }
         ],
-        "academic": "Module 6 \u2014 Presenting and defending",
+        "academic": "Module 6 — Presenting and defending",
         "output": "Defended, final approved report",
         "tags": [
           "defense"
@@ -351,17 +351,17 @@
     ],
     "risks": [
       {
-        "title": "Crunch zone 1 \u2014 Feb\u2013Mar 2027",
+        "title": "Crunch zone 1 — Feb–Mar 2027",
         "text": "The proposal is written while rotations continue. Mitigation: literature review starts in January with a matrix from day 1, so the proposal background is mostly assembled, not invented.",
         "severity": "elevated"
       },
       {
-        "title": "Crunch zone 2 \u2014 Apr 13 to Jun 4, 2027",
-        "text": "Ethics, collection, analysis, and a full report in ~7 weeks \u2014 colliding with the start of qual study. Engineering controls: collection hard-stops Apr 30; report done by May 20; everything data-independent finished before April (pipeline pre-built, chapters pre-written, results shells waiting).",
+        "title": "Crunch zone 2 — Apr 13 to Jun 4, 2027",
+        "text": "Ethics, collection, analysis, and a full report in ~7 weeks — colliding with the start of qual study. Engineering controls: collection hard-stops Apr 30; report done by May 20; everything data-independent finished before April (pipeline pre-built, chapters pre-written, results shells waiting).",
         "severity": "critical"
       },
       {
-        "title": "Qual lockdown \u2014 Jun\u2013Jul 2027",
+        "title": "Qual lockdown — Jun–Jul 2027",
         "text": "Qualification exam season: zero research obligations except genuine emergencies. The report was approved Jun 4. Defense prep starts after the last exam paper; defense is Aug 13.",
         "severity": "elevated"
       }
@@ -369,7 +369,7 @@
     "help": [
       {
         "lead": "Confused about a step?",
-        "body": "Read the matching academy module in the repo (Module 0 for topic selection \u2014 25 min read), or ask the research bot in Telegram."
+        "body": "Read the matching academy module in the repo (Module 0 for topic selection — 25 min read), or ask the research bot in Telegram."
       },
       {
         "lead": "Finished a task?",
@@ -377,7 +377,7 @@
       },
       {
         "lead": "Found new info from school?",
-        "body": "Tell the bot or push an update from a remote terminal \u2014 deadlines and rules live dynamically in the server store."
+        "body": "Tell the bot or push an update from a remote terminal — deadlines and rules live dynamically in the server store."
       },
       {
         "lead": "Deep methodology questions?",
