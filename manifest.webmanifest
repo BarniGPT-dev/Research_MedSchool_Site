@@ -1,0 +1,14 @@
+{
+  "name": "C2 Research Roadmap",
+  "short_name": "C2 Roadmap",
+  "description": "Live roadmap and team coordination for the C2 final-year research group.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F7FA",
+  "theme_color": "#0B4F6C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

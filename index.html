@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0B4F6C" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
     <title>C2 Final-Year Research Roadmap</title>
     <meta name="description" content="Dynamic clinical research roadmap and team coordination workspace driven by live remote terminal updates." />
     <meta property="og:title" content="C2 Final-Year Research Roadmap" />
@@ -16,10 +18,17 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-0jI7hk3T.js"></script>
+    <script type="module" crossorigin src="./assets/index-R_dDUiLm.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DQr2iziU.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").catch(() => {});
+        });
+      }
+    </script>
   </body>
 </html>
