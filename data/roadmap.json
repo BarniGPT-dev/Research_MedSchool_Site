@@ -3,7 +3,7 @@
     "title": "C2 Final-Year Research Roadmap",
     "institution": "Hayat Medical College × Zewditu Memorial Hospital",
     "subtitle": "6-member group clinical research coordination for the GP qualification year",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "links": [
       {
         "label": "Research bot",
@@ -67,8 +67,8 @@
         "firstName": "Eden",
         "handle": "@sunny_candle",
         "seat": "—",
-        "current": "Bring 2 topics for bot review",
-        "status": "todo"
+        "current": "Topics accepted ✅ — join the group sitting",
+        "status": "done"
       }
     ],
     "months": [
@@ -429,7 +429,7 @@
   },
   "meta": {
     "version": 3,
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "updatedBy": "research-bot",
     "sourceUrl": null,
     "lastSyncAt": null
