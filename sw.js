@@ -1,5 +1,5 @@
-// C2 Roadmap service worker — app-shell caching + live-data network-first.
-const CACHE = "c2-cache-v1";
+// C2 Roadmap service worker — network-first for HTML & live data, cache-first for hashed assets.
+const CACHE = "c2-cache-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
@@ -16,35 +16,64 @@ self.addEventListener("activate", (e) => {
   );
 });
 
+async function networkFirst(request, cacheKey) {
+  try {
+    const fresh = await fetch(request, { cache: "no-store" });
+    if (fresh && fresh.ok) {
+      const copy = fresh.clone();
+      caches.open(CACHE).then((c) => c.put(cacheKey, copy)).catch(() => {});
+    }
+    return fresh;
+  } catch {
+    const cached = await caches.match(cacheKey);
+    if (cached) return cached;
+    throw new Error("Offline and no cached response available");
+  }
+}
+
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   const url = new URL(e.request.url);
-  // Live data: network first, cache fallback (offline view of last snapshot).
-  // audit [16]: the app appends ?ts=... to bypass HTTP cache — key the cache by
-  // the canonical URL (no query), or offline fallback never matches.
-  if (url.pathname.endsWith("data/roadmap.json")) {
-    const key = url.origin + url.pathname;
+
+  // Never intercept or cache cross-origin API/auth calls (e.g. Cloud Run backend).
+  if (url.origin !== self.location.origin) return;
+
+  const canonicalKey = url.origin + url.pathname;
+
+  // 1. Live JSON data (/data/*.json): always network-first (no-store), canonical cache fallback offline.
+  if (url.pathname.includes("/data/") && url.pathname.endsWith(".json")) {
+    e.respondWith(networkFirst(e.request, canonicalKey));
+    return;
+  }
+
+  // 2. HTML shell & manifest: network-first so new deployments appear immediately.
+  if (
+    e.request.mode === "navigate" ||
+    url.pathname.endsWith("/") ||
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith("manifest.webmanifest")
+  ) {
+    e.respondWith(networkFirst(e.request, canonicalKey));
+    return;
+  }
+
+  // 3. Immutable hashed bundles & icons: cache-first to save mobile data.
+  if (url.pathname.includes("/assets/") || url.pathname.includes("/icons/")) {
     e.respondWith(
-      fetch(e.request)
-        .then((r) => {
-          const copy = r.clone();
-          caches.open(CACHE).then((c) => c.put(key, copy));
+      caches.match(e.request).then((hit) => {
+        if (hit) return hit;
+        return fetch(e.request).then((r) => {
+          if (r && r.ok) {
+            const copy = r.clone();
+            caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+          }
           return r;
-        })
-        .catch(() => caches.match(key))
+        });
+      })
     );
     return;
   }
-  // Everything else: cache first, network fill.
-  e.respondWith(
-    caches.match(e.request).then(
-      (hit) =>
-        hit ||
-        fetch(e.request).then((r) => {
-          const copy = r.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-          return r;
-        })
-    )
-  );
+
+  // 4. Default for any other same-origin file: network-first with cache fallback.
+  e.respondWith(networkFirst(e.request, canonicalKey));
 });
